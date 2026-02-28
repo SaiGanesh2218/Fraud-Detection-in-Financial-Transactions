@@ -1,0 +1,57 @@
+✅ Dataset Generated — Shape: (10000, 14)
+is_fraud
+0    0.7967
+1    0.2033
+Name: proportion, dtype: float64
+💾 Saved dataset as 'fraud_dataset.xlsx'
+
+🔄 Applying SMOTE to balance classes ...
+Before: [5975 1525]
+After : [5975 5975]
+
+🔹 Training Random Forest...
+[[1697  295]
+ [ 263  245]]
+              precision    recall  f1-score   support
+
+           0       0.87      0.85      0.86      1992
+           1       0.45      0.48      0.47       508
+
+    accuracy                           0.78      2500
+   macro avg       0.66      0.67      0.66      2500
+weighted avg       0.78      0.78      0.78      2500
+
+
+🔹 Training SVM...
+[[1393  599]
+ [ 174  334]]
+              precision    recall  f1-score   support
+
+           0       0.89      0.70      0.78      1992
+           1       0.36      0.66      0.46       508
+
+    accuracy                           0.69      2500
+   macro avg       0.62      0.68      0.62      2500
+weighted avg       0.78      0.69      0.72      2500
+
+
+🔹 Training Logistic Regression...
+[[1376  616]
+ [ 183  325]]
+              precision    recall  f1-score   support
+
+           0       0.88      0.69      0.77      1992
+           1       0.35      0.64      0.45       508
+
+    accuracy                           0.68      2500
+   macro avg       0.61      0.67      0.61      2500
+weighted avg       0.77      0.68      0.71      2500
+
+
+📊 Model Comparison:
+                  Model  Accuracy  AUC Score
+0        Random Forest    0.7768   0.796049
+1                  SVM    0.6908   0.750243
+2  Logistic Regression    0.6804   0.740689
+✅ Model performance within realistic range.
+💾 Models saved: 'fraud_rf_model.pkl', 'fraud_scaler.pkl'
